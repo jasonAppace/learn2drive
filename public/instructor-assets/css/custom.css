@@ -1,0 +1,366 @@
+.table td,
+.table th {
+  flex: 1;
+  /* width: 100% !important; */
+  min-width: 60px !important;
+  word-wrap: break-word;
+}
+
+td {
+  white-space: normal;
+  word-wrap: break-word;
+  max-width: 300px !important;
+  overflow: hidden;
+}
+
+.BG_SET {
+  background: url("assets/images/Frame 2147224848.png") no-repeat center center;
+  background-size: cover;
+}
+
+.round-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+li.Notification-li {
+  list-style: none;
+  padding: 8px 20px;
+}
+
+.notificationBtn {
+  width: 35px;
+  height: 35px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.NotificationText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+li.Notification-li:hover {
+  background: #ff691b;
+}
+
+.NotificationCheckBox {
+  display: none;
+}
+
+li.Notification-li:hover .NotificationCheckBox {
+  display: block;
+}
+
+.Icon-BG {
+  width: 50px;
+  height: 50px;
+  background: #ff691b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+/*---------------------------------------------- Schedule Section Start -----------------------------------------------------*/
+
+div#datepicker table th,
+div#datepicker table td {
+    text-align: center;
+}
+
+div#datepicker table .ui-state-default {
+    height: 44px;
+    width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 2px;
+    color: #ff6d19;
+    font-weight: 600;
+    background: #ff6d1917;
+}
+
+div#datepicker table a.ui-state-default.ui-state-active {
+    background: #ff6d19;
+    color: #fff;
+}
+
+div#datepicker table th {
+    padding: 8px 0;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.ui-datepicker-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.ui-datepicker-header a.ui-datepicker-next.ui-corner-all {
+    order: 1;
+}
+
+.ui-datepicker-header>a {
+    height: 40px;
+    width: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #ff6d19;
+    background: #ff6d1917;
+}
+
+div#datepicker table .ui-state-disabled .ui-state-default {
+    background: transparent;
+    color: #000;
+    font-weight: 200;
+}
+
+div#datepicker table a.ui-state-default:hover {
+    background: #ff6d1933;
+}
+
+.calendly-wrapper .containers {
+    display: inline-block;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 1px 8px 0 rgb(0 0 0/8%);
+    border: 1px solid #ddd;
+    max-width: 800px;
+}
+
+section.calendly-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 100vh; */
+}
+
+.calender-wrapper {
+    padding: 20px;
+    border-left: 1px solid #ddd;
+    height: 100%;
+    border-right: 1px solid #ddd;
+}
+
+.company-info {
+    padding: 20px;
+}
+
+.company-info h3 {
+    margin: 10px 0 20px;
+}
+
+.badges {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a9c;
+    margin: 0 0 20px;
+}
+
+.logo-sec {
+    padding: 30px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.badges i {
+    font-size: 20px;
+}
+
+.ui-datepicker-header>a:not(.ui-state-disabled) {
+    cursor: pointer;
+}
+
+.time-active .containers,
+.form-active .containers {
+    max-width: 1276px;
+}
+
+.wrapper-time {
+    padding: 30px;
+    height: 100%;
+    max-height: 450px;
+    overflow-y: scroll;
+    padding-top: 0;
+    margin: 7px;
+}
+
+p.bgText {
+    font-size: 20px;
+    position: sticky;
+    top: 0;
+    background: #fff;
+    padding: 25px 0;
+}
+
+.time-slot {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    border: 2px solid #ff6d193d;
+    margin: 10px auto;
+    border-radius: 7px;
+    font-weight: 600;
+    color: #ff6d19;
+    cursor: pointer;
+}
+
+.ui-datepicker-header>a.ui-state-disabled {
+    background: transparent;
+    color: #000;
+}
+
+.wrapper-time::-webkit-scrollbar {
+    width: 8px;
+    /* width of the entire scrollbar */
+}
+
+.wrapper-time::-webkit-scrollbar-track {
+    background: transparent;
+    /* color of the tracking area */
+}
+
+.wrapper-time::-webkit-scrollbar-thumb {
+    background-color: rgb(109, 109, 109);
+    border-radius: 99px;
+}
+
+.time-slot.active>span {
+    background: #6d6d6d;
+    color: #fff;
+    height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48%;
+    border-radius: 6px;
+}
+
+.time-slot:hover {
+    border-color: #ff6d19;
+}
+
+section.calendly-wrapper:not(.time-active) .tim-col {
+    width: 0;
+    height: 0;
+    flex: 0;
+}
+
+section.calendly-wrapper:not(.time-active) .tim-col>div {
+    padding: 0;
+}
+
+.time-active .tim-col,
+.time-active .tim-col>div {
+    transition: 0.3s all;
+}
+
+.time-slot.active {
+    border-color: transparent;
+    gap: 6px;
+}
+
+.time-slot>div {
+    width: 0;
+    overflow: hidden;
+}
+
+.time-slot.active>div {
+    width: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff6d19;
+    height: 50px;
+    color: #fff;
+    border-radius: 6px;
+    transition: 0.3s all;
+    white-space: nowrap;
+}
+
+section.calendly-wrapper.form-active .col:nth-child(2) {
+    display: none;
+}
+
+section.calendly-wrapper:not(.form-active) .col:nth-child(3) {
+    display: none;
+}
+
+section.calendly-wrapper.form-active .col:nth-child(3) {
+    flex: auto;
+    width: 30%;
+}
+
+.form-sec {
+    padding: 20px;
+    border-left: 1px solid #ddd;
+    height: 100%;
+}
+
+.form-sec input {
+    max-width: 100%;
+    min-width: 400px;
+    height: 45px;
+    border: 1px solid #b2b2b2;
+    border-radius: 6px;
+}
+
+.form-sec label {
+    display: block;
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.form-sec textarea {
+    max-width: 100%;
+    min-width: 400px;
+    height: 80px;
+    border: 1px solid #b2b2b2;
+    border-radius: 6px;
+}
+
+.calendly-wrapper button {
+    height: 50px;
+    border-radius: 99px;
+    padding: 0 30px;
+    background: #ff6d19;
+    color: #fff;
+    border: 0;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.calendly-wrapper .form-sec p {
+    max-width: 440px;
+}
+
+.calendly-wrapper .form-sec a {
+    font-weight: 600;
+    color: #ff6d19;
+}
+
+label.upload-p {
+    margin-bottom: 10px;
+}
+
+/*---------------------------------------------- Schedule Section End -----------------------------------------------------*/
